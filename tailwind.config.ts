@@ -1,8 +1,8 @@
 import type { Config } from "tailwindcss";
 import tailwindcssAnimate from "tailwindcss-animate";
 
-const config = {
-  darkMode: "class",
+const config: Config = {
+  darkMode: "class", // no need for ["class"] in v3
   content: [
     "./pages/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
@@ -104,7 +104,7 @@ const config = {
       },
     },
   },
-   plugins: [tailwindcssAnimate],
-} satisfies Config;
+  plugins: [tailwindcssAnimate],
+};
 
 export default config;
